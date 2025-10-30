@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Elegance</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Elegance</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="cart.html">Cart <span id="cart-count">0</span></a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="shop-header">
+            <h2>Our Collection</h2>
+            <div class="filter">
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="casual">Casual</option>
+                    <option value="evening">Evening</option>
+                    <option value="wedding">Wedding</option>
+                </select>
+                <select id="price-filter">
+                    <option value="all">All Prices</option>
+                    <option value="0-50">$0 - $50</option>
+                    <option value="50-100">$50 - $100</option>
+                    <option value="100+">$100+</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="featured">
+            <h2>Featured Dresses</h2>
+            <div class="products">
+                <div class="product">
+                    <img src="image/dress1.webp" alt="Summer Floral Dress">
+                    <h3>Summer Floral Dress</h3>
+                    <p>₹3000.00</p>
+                    <button class="add-to-cart" data-id="1">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="image\dress2.jpg" alt="Evening Gown">
+                    <h3>Evening Gown</h3>
+                    <p>₹6000.00</p>
+                    <button class="add-to-cart" data-id="2">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="image/dress3.jpg" alt="Casual Sundress">
+                    <h3>Casual Sundress</h3>
+                    <p>₹4000.00</p>
+                    <button class="add-to-cart" data-id="3">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+     <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Elegance brings you the latest fashion trends with quality and style.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-map-marker-alt"></i>  FashionMart ,mangalore</p>
+                <p><i class="fas fa-phone"></i> 0945 2542 1458</p>
+                <p><i class="fas fa-envelope"></i> FashionMart@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 Elegance. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+</html>
